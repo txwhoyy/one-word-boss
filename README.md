@@ -18,7 +18,7 @@ Against the judge's brief, the word scores on all three counts at once. It is **
 
 ## How it works
 
-`main.ts` writes a single word to `/output/entry.txt`. That's the whole entry.
+`main.ts` writes exactly one word — `ASAP`, four capital letters, no trailing newline — to `/output/entry.txt`. That file is the whole entry: the grader reads the word straight from it, so there is nothing else to configure, no output to format, and no extra text to trim. Before writing, the program checks the word against the gate's own rules (one word, 1–30 characters, no whitespace) and refuses to run if it ever stops matching, so a careless edit can never silently break the entry.
 
 ## Run it
 
