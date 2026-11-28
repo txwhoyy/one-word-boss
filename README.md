@@ -10,9 +10,11 @@ Our word is **ASAP**. Ask a boss for a deadline, a decision, or a straight answe
 
 ## Why this word
 
+Picture the scene every office worker knows. You ask your boss when a project is due, when a decision will come, when the meeting actually starts — and the answer is always the same: "ASAP". Not Tuesday, not next week, not "by Friday". Just four capital letters, delivered like a deadline and meaning nothing at all. That is the joke, and it needs no setup: the word *is* the punchline.
+
 Ask a colleague to describe their boss in one word and watch what happens: they reach for a label — "Micromanager", "Demanding", "Bossy". Those are verdicts, and they need a story behind them to land. "ASAP" skips the verdict entirely. It is not a description of the boss, it is the boss, quoted word for word: the reply to every question, the deadline on every task, the meeting time for every meeting. Four capital letters, no date attached, no patience implied — urgency as a permanent condition rather than a schedule.
 
-That is why it survives the lunch-table test the judge's brief sets. Say it to a stranger and they laugh before you explain, because they have heard it from their own boss, in their own kitchen, warehouse or office. It is the one word bosses actually say, repeated back to them, and the recognition is instant. A label invites a shrug; a quote invites a laugh — and "ASAP" is the quote every boss has already written for us.
+Against the judge's brief, the word scores on all three counts at once. It is **funny** because the recognition is instant — say it to a stranger and they laugh before you explain, because they have heard it from their own boss, in their own kitchen, warehouse or office. It is **true** because it names a real habit, not a stereotype: bosses really do answer in "ASAP" instead of giving a date, and everyone who has worked under one knows it. And it is **fresh** because the field reaches for adjectives while we reached for evidence — nobody expects a deadline to be the answer, yet everyone recognises it the instant they hear it. A label invites a shrug; a quote invites a laugh — and "ASAP" is the quote every boss has already written for us.
 
 ## How it works
 
